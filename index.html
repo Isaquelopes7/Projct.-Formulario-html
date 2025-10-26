@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário simples</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1><ins>Cadastro Pessoal</ins></h1>
+    <p id="sub">Preencha com suas informações</p>
+    <form>
+        <fieldset class="grupo">    <!-- Cria um espaço-->
+            <div class="campo">
+                <label><strong>Nome : </strong></label>
+                <input type="text" name="nm" id="nm">
+                <div class="campo">
+                    <label><strong>Sobrenome :</strong></label>
+                    <input type="text" name="sbn" id="sbn">
+                </div>
+            </div>
+        </fieldset>
+        <div class="campo">
+            <label><strong>Data de Nascimento :</strong></label>
+            <input type="date" name="dtn" id="dtn">
+        </div>
+        <div id="check">
+            <label><strong>Gênero: </strong></label>
+            <input type="radio" name="gn" id="masc" checked>
+            <label><em>M</em></label> |
+            <input type="radio" name="gn" id="fem">
+            <label><em>F</em></label> |
+            <input type="radio" name="gn" id="nif">
+            <label><em>Prefiro não informar</em></label>
+        </div>
+
+        <div class="campo">
+            <label><strong>Estado Civil : </strong></label>
+            <select id="EC">
+                <option selected disabled value="">Selecione :</option>
+                <option>Solteiro(a)</option>
+                <option>Casado(a)</option>
+                <option>Divorciado(a)</option>
+            </select>
+        </div>
+
+        <div class="campo">
+            <label><strong>Telefone :</strong></label>
+            <input type="number" name="tlf" id="tlf">
+        </div>
+        <div class="campo">
+            <label><strong>Email: </strong>
+                <input type="email" name="eml" id="eml">
+            </label>
+        </div>
+        <div class="campo">
+            <label><strong>Senha :</strong></label>
+            <input type="password" name="snh" id="snh">
+        </div>
+        <fieldset class="grupo">
+            <div class="campo">
+                <label><strong>Selecione uma língua estrangeira que saiba (pelo menos o básico):</strong></label>
+               <input type="checkbox" name="ling" > Inglês
+               <input type="checkbox" name="ling" > Espanhol
+               <input type="checkbox" name="ling"> Não sei nenhuma
+            </div>
+        </fieldset>
+
+        <div class="campo">
+            <br>
+            <label><strong>Conte mais sobre você! (Opcional)</strong></label>
+            <textarea rows ="6" style="width: 26em;" id="você" name="você"></textarea>
+        </div>
+
+        <button class="bt" type="submit" onclick="Cadastrar()">Cadastrar</button>
+    </form>
+    <div id="f">
+        &copf;<em>SistemaDeCadastro - Isaque Lopes</em>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
